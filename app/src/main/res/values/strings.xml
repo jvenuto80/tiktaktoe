@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AndroidApp</string>
+    <string name="title">Tic-Tac-Toe</string>
+    <string name="human_vs_human">Human vs Human</string>
+    <string name="human_vs_computer">Human vs Computer</string>
+    <string name="score">X Wins: %1$d | O Wins: %2$d | Draws: %3$d</string>
+    <string name="reset">Reset Game</string>
+</resources>
